@@ -7,22 +7,22 @@ class Costlens < Formula
   on_macos do
     on_arm do
       url "https://github.com/Costlens-dev/prompt-craft/releases/download/cli-v0.1.0/costlens_darwin_arm64.tar.gz"
-      sha256 "PLACEHOLDER"
+      sha256 "21fc4b01b09658842a138619c67e32324c613525bdd7ab13782e769e5dc794e6"
     end
     on_intel do
       url "https://github.com/Costlens-dev/prompt-craft/releases/download/cli-v0.1.0/costlens_darwin_amd64.tar.gz"
-      sha256 "PLACEHOLDER"
+      sha256 "8ee6a2e76dfdb761200fa90eb8eb26f371ba6ac9107fb7728c14570d90255787"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Costlens-dev/prompt-craft/releases/download/cli-v0.1.0/costlens_linux_arm64.tar.gz"
-      sha256 "PLACEHOLDER"
+      sha256 "50d4f9e32eccc03aa01c566216b56f3797a8a0fd3acd8044b32845408eed78bd"
     end
     on_intel do
       url "https://github.com/Costlens-dev/prompt-craft/releases/download/cli-v0.1.0/costlens_linux_amd64.tar.gz"
-      sha256 "PLACEHOLDER"
+      sha256 "fd1cf9fd7c642946ea8e15f603fcc82da8b09c7aeacf7b92c07e8d15d7d66bfb"
     end
   end
 
